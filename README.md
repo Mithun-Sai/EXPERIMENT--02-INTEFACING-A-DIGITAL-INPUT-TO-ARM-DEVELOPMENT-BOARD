@@ -156,9 +156,14 @@ void Error_Handler(void)
 ```
 
 ## Output:
- 
+<img width="1280" height="1153" alt="image" src="https://github.com/user-attachments/assets/b1effd12-4ead-4855-b39f-dc4c837f7bd0" />
+
 ## layout of the circuit:
- 
+<img width="1366" height="728" alt="Screenshot 2026-10-31 134256" src="https://github.com/user-attachments/assets/ea02671e-eeda-49dc-b6d8-a4e063252bd9" />
+
+
+<img width="1366" height="730" alt="image" src="https://github.com/user-attachments/assets/9eae80de-4675-4526-b048-82f9f8a12954" />
+
  
 ## Result :
 Interfacing a digital Input (Pushbutton ) with ARM microcontroller based IOT development is executed and the results are verified.
