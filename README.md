@@ -1,4 +1,4 @@
-# EXPERIMENT--02-INTEFACING-A-DIGITAL-INPUT-TO-ARM-DEVELOPMENT-BOARD
+<img width="4000" height="3000" alt="IMG_20261202_130835" src="https://github.com/user-attachments/assets/28b703b3-70da-4952-8373-df2bcd61fe7a" /># EXPERIMENT--02-INTEFACING-A-DIGITAL-INPUT-TO-ARM-DEVELOPMENT-BOARD
 ## Aim: To Interface a Digital Input  (userpush button  ) to ARM   development board and write a  program to obtain  the data and flash the led  
 ## Components required: STM32 CUBE IDE, ARM IOT development board,  STM programmer tool.
 ## Theory 
@@ -156,7 +156,9 @@ void Error_Handler(void)
 ```
 
 ## Output:
-<img width="1280" height="1153" alt="image" src="https://github.com/user-attachments/assets/b1effd12-4ead-4855-b39f-dc4c837f7bd0" />
+<img width="4000" height="3000" alt="IMG_20261202_130835" src="https://github.com/user-attachments/assets/c5c8686e-ddd8-426a-8586-a4c15cb29007" />
+
+<img width="4000" height="3000" alt="IMG_20261202_130610" src="https://github.com/user-attachments/assets/c0769557-3f47-48dd-a6fa-70417a5edcdf" />
 
 ## layout of the circuit:
 <img width="1366" height="728" alt="Screenshot 2026-10-31 134256" src="https://github.com/user-attachments/assets/ea02671e-eeda-49dc-b6d8-a4e063252bd9" />
